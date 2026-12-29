@@ -1,5 +1,7 @@
 # Wifi Watch
-Simple repository to watch for new hosts that join the network. Uses ICMP ping messages to detect new hosts and displays them in a slick web interface.
+Simple project to watch for new hosts that join the network. Uses ICMP ping messages to detect new hosts and displays them in a slick web interface. Also lists hostname and mac address if the watcher is on the same network.
+
+<img width="1812" height="768" alt="wifi-watch-p1" src="https://github.com/user-attachments/assets/3c5f2860-59b0-4113-925c-0f89aa2d6afe" />
 
 ## Motivations
 I created this project as part of my home network monitoring suite. This project started out as an experiment to see what devices were on my network and to help out a friend who was worried about neighbors stealing their wifi. I ended up improving my ability to work with AI and leverage my understanding of networks and protocols in order to create a viable solution.
