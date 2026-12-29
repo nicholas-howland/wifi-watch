@@ -6,7 +6,7 @@ Wants=network-online.target
 [Service]
 Type=simple
 WorkingDirectory=/opt/wifi-watch
-Environment="WIFI_WATCH_NETWORK=192.168.1.0/24"
+Environment="WIFI_WATCH_NETWORK=USER_DEFINED_NETWORK"
 Environment="WIFI_WATCH_INTERVAL=15"
 Environment="WIFI_WATCH_WEB_HOST=127.0.0.1"
 Environment="WIFI_WATCH_WEB_PORT=5000"
