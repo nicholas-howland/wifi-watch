@@ -20,3 +20,9 @@ Simply download the git repository, change the variubles in the `run.sh` file to
 
 ## Installation of the Application
 Installation of this application should be done with care, as it scans the network that was configured in its service, this could lead to at the minimum a less than friendly exchange of words with an administrator. Where should this be installed? Maybe a rasbperry pi with an attached screen, maybe an old laptop, really anything that has a wifi card and a screen.
+
+
+## Updates
+| Date | Description |
+| - | - |
+| 12/29/2026 | Updated installation script so that it prompts the user for a network block to monitor. |
