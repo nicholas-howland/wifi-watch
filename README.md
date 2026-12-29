@@ -2,7 +2,7 @@
 Simple repository to watch for new hosts that join the network. Uses ICMP ping messages to detect new hosts and displays them in a slick web interface.
 
 ## Motivations
-I created this project as part of my home network monitoring suite. Literally the entire thing was coded by ChatGPT, this saved me days and possibly weeks of creating a decent solution that would be good enough to do some wifi device monitoring.
+I created this project as part of my home network monitoring suite. This project started out as an experiment to see what devices were on my network and to help out a friend who was worried about neighbors stealing their wifi. I ended up improving my ability to work with AI and leverage my understanding of networks and protocols in order to create a viable solution.
 
 ## Notes
 This applicaiton runs on flask and is only designed for small to medium networks and home networks. It relies on arp tables which are only accurate for the hosts on the local network. Devices are identified by MAC address only. If mac randomization is used by devices that join the network this can be misleading, for example if a new device joins the network that uses mac randomization over time it may appear that a new device joins the network every couple days when it is not the case.
