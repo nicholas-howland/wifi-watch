@@ -27,4 +27,4 @@ Installation of this application should be done with care, as it scans the netwo
 ## Updates
 | Date | Description |
 | - | - |
-| 12/29/2026 | Updated installation script so that it prompts the user for a network block to monitor. |
+| 12/29/2026 | Updated installation script so that it prompts the user for a network block to monitor. Also added picture of working product |
